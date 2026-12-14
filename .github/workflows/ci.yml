@@ -22,7 +22,7 @@ concurrency:
 
 jobs:
   dependency-policy:
-    uses: libre-ai/project-governance/.github/workflows/reusable-dependency-policy.yml@fb4a20fa7b0cd0eef76b59c55e22d6e73817bcd7
+    uses: libre-ai/project-governance/.github/workflows/reusable-dependency-policy.yml@9e4057134888ab08408b68e9f4efa887c6589ce9
   rust:
     name: Rust core and bridge
     runs-on: ubuntu-24.04
